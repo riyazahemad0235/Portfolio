@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Riyaz Ahemad | Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of MD Riyaz Ahemad, a full-stack developer in Hyderabad with an interest in cybersecurity."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="name" href="#">Riyaz Ahemad</a>
+      <nav>
+        <a href="#work">Projects</a>
+        <a href="#about">About</a>
+        <button id="theme" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>I build web apps and care about keeping them secure.</h1>
+        <p>
+          I’m MD Riyaz Ahemad, a Computer Science graduate in Hyderabad. I work
+          with the MERN stack, Next.js and TypeScript, and I’m looking for an
+          entry-level software developer role.
+        </p>
+        <a
+          class="button"
+          href="https://github.com/riyazahemad0235"
+          target="_blank"
+          rel="noopener"
+          >View my GitHub</a
+        >
+      </section>
+
+      <section id="work">
+        <h2>Projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true">
+            All
+          </button>
+          <button type="button" data-filter="security" aria-pressed="false">
+            Security
+          </button>
+          <button type="button" data-filter="web" aria-pressed="false">
+            Web apps
+          </button>
+        </div>
+
+        <ul class="projects">
+          <li class="featured" data-type="security">
+            <h3>PQC UPI Plugin</h3>
+            <p>
+              A plugin that applies post-quantum cryptography to UPI payments,
+              to protect transactions against future quantum attacks.
+            </p>
+            <a
+              href="https://post-quantum-cryptography-upi-plugin.onrender.com/"
+              target="_blank"
+              rel="noopener"
+              >Open PQC UPI Plugin</a
+            >
+          </li>
+          <li data-type="web">
+            <h3>Todo App</h3>
+            <p>
+              Add tasks and keep track of which ones are still open and which
+              are completed.
+            </p>
+            <a
+              href="https://riyazahemad0235.github.io/Riyaz-Portfolio/TodoApp/"
+              target="_blank"
+              rel="noopener"
+              >Open Todo App</a
+            >
+          </li>
+          <li data-type="web">
+            <h3>Movier</h3>
+            <p>
+              A movie recommendation app that helps you find something to watch.
+            </p>
+            <a
+              href="https://movier-recommendation.vercel.app/"
+              target="_blank"
+              rel="noopener"
+              >Open Movier</a
+            >
+          </li>
+          <li data-type="web">
+            <h3>FoodFlix</h3>
+            <p>A food-focused web app for browsing and discovering dishes.</p>
+            <a
+              href="https://food-flix-9f7bhctec-riyazahemad0235s-projects.vercel.app/"
+              target="_blank"
+              rel="noopener"
+              >Open FoodFlix</a
+            >
+          </li>
+          <li data-type="web">
+            <h3>Expense Tracker</h3>
+            <p>Record your spending and see where your money goes.</p>
+            <a
+              href="https://expense-tracker-prmiba5k0-riyazahemad0235s-projects.vercel.app/"
+              target="_blank"
+              rel="noopener"
+              >Open Expense Tracker</a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <section id="about">
+        <h2>About</h2>
+        <dl>
+          <dt>Education</dt>
+          <dd>
+            B.Tech in Computer Science and Engineering, Swami Vivekananda
+            Institute of Technology, Secunderabad (2022 to 2026)
+          </dd>
+          <dt>Development</dt>
+          <dd>MongoDB, Express, React, Node.js, Next.js, TypeScript</dd>
+          <dt>Interests</dt>
+          <dd>Cybersecurity and post-quantum cryptography</dd>
+        </dl>
+      </section>
+    </main>
+
+    <footer>© <span id="year"></span> MD Riyaz Ahemad</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
